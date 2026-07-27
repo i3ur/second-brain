@@ -6,6 +6,12 @@ Linear is the action layer of the AI Engineer Operating System.
 
 The handbook explains what matters and why. Linear tracks what is being done, in what order, with what acceptance criteria.
 
+## Active Workspace
+
+- Team: [IUR](https://linear.app/iurii-second-brain/team/IUR/active)
+- Project: [AI Engineer OS](https://linear.app/iurii-second-brain/project/ai-engineer-os-f3b521d11c36)
+- Current milestone: `Milestone 1 - AI Engineer Development Environment`
+
 ## Recommended Structure
 
 Use initiatives or projects for:
@@ -99,6 +105,17 @@ Recommended labels:
 - evaluation
 - observability
 
+The IUR team currently has the following learning-system labels configured:
+
+- capability
+- first-principles
+- theory
+- implementation
+- testing
+- production
+- docs
+- knowledge-debt
+
 ## Capability Issue Template
 
 ```markdown
@@ -141,4 +158,3 @@ Recommended labels:
 
 ## Next Month Focus
 ```
-

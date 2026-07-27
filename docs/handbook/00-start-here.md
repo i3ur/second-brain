@@ -8,19 +8,9 @@ The goal is not to complete courses. The goal is to become able to design, build
 
 ## Current Focus
 
-The current phase is handbook design and bootstrap.
+Milestone 1 is active: AI Engineer Development Environment.
 
-Do not generate the full curriculum yet. First establish the handbook as the source of truth for:
-
-- learning philosophy
-- capability map
-- learning levels
-- technology defaults
-- Second Brain roadmap
-- Linear workflow
-- GitHub workflow
-- review cadence
-- agent handoff protocol
+The handbook skeleton and initial GitHub repository are in place. Linear now contains the executable backlog in the `AI Engineer OS` project. The next implementation work is to establish the Python service foundation and its quality gates before adding AI behavior.
 
 ## User Profile
 
@@ -51,6 +41,12 @@ The system has four artifacts:
 - GitHub: implementation history, documentation, ADRs, tests, and project evidence.
 - Monthly review: adaptation loop for capabilities, tools, papers, architecture, and knowledge debt.
 
+## Active Links
+
+- GitHub repository: https://github.com/i3ur/second-brain
+- Linear project: https://linear.app/iurii-second-brain/project/ai-engineer-os-f3b521d11c36
+- Linear team: https://linear.app/iurii-second-brain/team/IUR/active
+
 ## Source Boundaries
 
 - Use this handbook for durable knowledge and decisions.
@@ -60,11 +56,11 @@ The system has four artifacts:
 
 ## Immediate Next Actions
 
-1. Finish the handbook skeleton.
-2. Refine the capability map into Linear-ready capability issues.
-3. Define the first milestone: AI Engineer Development Environment.
-4. Bootstrap the GitHub repository structure.
-5. Create the initial Second Brain walking-skeleton plan.
+1. Complete `IUR-5`: define and verify the Python toolchain.
+2. Complete `IUR-6`: scaffold the typed Python package.
+3. Complete `IUR-7`: build the minimal FastAPI service.
+4. Complete `IUR-8`: add unit and API tests.
+5. Complete `IUR-9` through `IUR-12`: establish CI, configuration boundaries, evidence tracking, and the Linear workflow.
 
 ## Handoff Protocol
 
@@ -79,4 +75,3 @@ Every agent or substantial work session should leave a short handoff note with:
 - pitfalls or repeated context to avoid rediscovering
 
 Use the template in `05-operating-system/agent-handoff-protocol.md`.
-
